@@ -1,0 +1,79 @@
+{
+  "id": 55,
+  "name": "Eredar",
+  "client_file": "Eredar",
+  "faction": "Horde",
+  "male_display": 977441,
+  "female_display": 977442,
+  "classes": [
+    1,
+    2,
+    3,
+    4,
+    5,
+    7,
+    8,
+    9,
+    11,
+    12,
+    13,
+    14,
+    15,
+    16,
+    17,
+    18,
+    19,
+    20,
+    21,
+    22,
+    23,
+    24,
+    25,
+    26,
+    27,
+    28,
+    29,
+    30,
+    31,
+    32
+  ],
+  "char_sections": 63352,
+  "dbc_rows": {
+    "ChrRaces": 1,
+    "CharBaseInfo": 30,
+    "CharStartOutfit": 72,
+    "CharSections": 63352,
+    "CharacterFacialHairStyles": 487,
+    "CharHairGeosets": 26,
+    "CreatureDisplayInfo": 2,
+    "CreatureModelData": 2
+  },
+  "display_ids": [
+    977441,
+    977442
+  ],
+  "extra_display_ids": [],
+  "model_ids": [
+    901261,
+    901262
+  ],
+  "models": [
+    "Character/eredar/Female",
+    "Character/eredar/Male"
+  ],
+  "files_copied": 974,
+  "files_missing": [],
+  "skin_geoset_fixes": [],
+  "placeholder_textures_cleared": 0,
+  "portraits": {
+    "male": {
+      "path": "Portraits/male.png",
+      "source": "Charactercreate-races_eredar-male.png"
+    },
+    "female": {
+      "path": "Portraits/female.png",
+      "source": "Charactercreate-races_eredar-female.png"
+    }
+  },
+  "portraits_missing": []
+}

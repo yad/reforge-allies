@@ -1,0 +1,37 @@
+[
+    {
+      "name": "Murloc",
+      "client_file": "MURLOC",
+      "source": 30,
+      "target": 24,
+      "faction": "Alliance",
+      "allowed_classes": ["Warrior", "Paladin", "Hunter", "Rogue", "Priest", "Shaman", "Mage", "Warlock", "Druid"],
+      "names": {
+        "enUS": ["Murloc", "Murloc"],
+        "frFR": ["Murloc", "Murloc"]
+      },
+      "background": "Gnome",
+      "icon_fallback": "HUMAN",
+      "outfit": "copy",
+      "outfit_from": 1,
+      "info": "Peuple amphibie des côtes et des rivières, désormais allié aux peuples de l'Alliance."
+    },
+    {
+      "name": "Ogre",
+      "client_file": "OGRE",
+      "source": 53,
+      "target": 27,
+      "swap_model_sexes": true,
+      "faction": "Horde",
+      "allowed_classes": ["Warrior", "Paladin", "Hunter", "Rogue", "Priest", "Shaman", "Mage", "Warlock", "Druid"],
+      "names": {
+        "enUS": ["Ogre", "Ogre"],
+        "frFR": ["Ogre", "Ogresse"]
+      },
+      "background": "Orc",
+      "icon_fallback": "ORC",
+      "outfit": "copy",
+      "outfit_from": 2,
+      "info": "Puissants descendants des clans de Draenor, les ogres combattent aux côtés de la Horde."
+    }
+]
