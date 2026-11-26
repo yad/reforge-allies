@@ -1,0 +1,106 @@
+{
+  "id": 81,
+  "name": "Darkfallen",
+  "client_file": "DarkfallenHorde",
+  "faction": "Horde",
+  "male_display": 977499,
+  "female_display": 977500,
+  "classes": [
+    1,
+    2,
+    3,
+    4,
+    5,
+    7,
+    8,
+    9,
+    11,
+    12,
+    13,
+    14,
+    15,
+    16,
+    17,
+    18,
+    19,
+    20,
+    21,
+    22,
+    23,
+    24,
+    25,
+    26,
+    27,
+    28,
+    29,
+    30,
+    31,
+    32
+  ],
+  "char_sections": 2014,
+  "dbc_rows": {
+    "ChrRaces": 1,
+    "CharBaseInfo": 30,
+    "CharStartOutfit": 72,
+    "CharSections": 2014,
+    "CharacterFacialHairStyles": 22,
+    "CharHairGeosets": 19,
+    "CreatureDisplayInfo": 2,
+    "CreatureModelData": 2
+  },
+  "display_ids": [
+    977499,
+    977500
+  ],
+  "extra_display_ids": [],
+  "model_ids": [
+    901309,
+    901310
+  ],
+  "models": [
+    "Character/Darkfallen/Female",
+    "Character/Darkfallen/Male"
+  ],
+  "files_copied": 1071,
+  "files_missing": [
+    "Character/BloodElf/ScalpLowerHair00_00.blp",
+    "Character/BloodElf/ScalpLowerHair00_01.blp",
+    "Character/BloodElf/ScalpLowerHair00_02.blp",
+    "Character/BloodElf/ScalpLowerHair00_03.blp",
+    "Character/BloodElf/ScalpLowerHair00_04.blp",
+    "Character/BloodElf/ScalpLowerHair00_05.blp",
+    "Character/BloodElf/ScalpLowerHair00_06.blp",
+    "Character/BloodElf/ScalpLowerHair00_07.blp",
+    "Character/BloodElf/ScalpLowerHair00_08.blp",
+    "Character/BloodElf/ScalpLowerHair00_09.blp",
+    "Character/BloodElf/ScalpLowerHair00_10.blp",
+    "Character/BloodElf/ScalpLowerHair00_11.blp",
+    "Character/BloodElf/ScalpLowerHair00_12.blp",
+    "Character/BloodElf/ScalpUpperHair00_00.blp",
+    "Character/BloodElf/ScalpUpperHair00_01.blp",
+    "Character/BloodElf/ScalpUpperHair00_02.blp",
+    "Character/BloodElf/ScalpUpperHair00_03.blp",
+    "Character/BloodElf/ScalpUpperHair00_04.blp",
+    "Character/BloodElf/ScalpUpperHair00_05.blp",
+    "Character/BloodElf/ScalpUpperHair00_06.blp",
+    "Character/BloodElf/ScalpUpperHair00_07.blp",
+    "Character/BloodElf/ScalpUpperHair00_08.blp",
+    "Character/BloodElf/ScalpUpperHair00_09.blp",
+    "Character/BloodElf/ScalpUpperHair00_10.blp",
+    "Character/BloodElf/ScalpUpperHair00_11.blp",
+    "Character/BloodElf/ScalpUpperHair00_12.blp"
+  ],
+  "skin_geoset_fixes": [],
+  "placeholder_textures_cleared": 0,
+  "portraits": {
+    "male": {
+      "path": "Portraits/male.png",
+      "source": "Charactercreate-races_darkfallen-male_horde.png"
+    },
+    "female": {
+      "path": "Portraits/female.png",
+      "source": "Charactercreate-races_darkfallen-female_horde.png"
+    }
+  },
+  "portraits_missing": []
+}

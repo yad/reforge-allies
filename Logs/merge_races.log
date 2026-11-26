@@ -1,0 +1,158 @@
+
+=== merge_races.py ===
+[info] patch-X.mpq copié vers D:\repo\reforge-allies\04-Merge\patch-Z.mpq pour préparer le patch différentiel
+[warn] race PNJ 'Roué' (ID 14) remplacée par Broken ; les displays PNJ sont conservés mais leur apparence peut changer
+[warn] race PNJ 'Gobelin' (ID 9) remplacée par Goblin ; les displays PNJ sont conservés mais leur apparence peut changer
+[warn] race PNJ 'Naga' (ID 13) remplacée par Naga ; les displays PNJ sont conservés mais leur apparence peut changer
+[warn] race PNJ 'Troll des forêts' (ID 18) remplacée par Forest Troll ; les displays PNJ sont conservés mais leur apparence peut changer
+[warn] race PNJ 'Troll des glaces' (ID 21) remplacée par Ice Troll ; les displays PNJ sont conservés mais leur apparence peut changer
+[warn] race PNJ 'Gangr'orc' (ID 12) remplacée par Fel Orc ; les displays PNJ sont conservés mais leur apparence peut changer
+[warn] race PNJ 'Squelette' (ID 15) remplacée par Lightforged Draenei ; les displays PNJ sont conservés mais leur apparence peut changer
+[warn] race PNJ 'Rohart' (ID 17) remplacée par Nightborne ; les displays PNJ sont conservés mais leur apparence peut changer
+[warn] race PNJ 'Squelette du Norfendre' (ID 20) remplacée par Illidari Blood Elf ; les displays PNJ sont conservés mais leur apparence peut changer
+[info] High Elf: apparence de la race 10 dans D:\repo\reforge-allies\04-Merge\patch-Z.mpq ; modèles et personnalisations de la race source remplacés
+[info] High Elf: 645 textures de visage recolorées en bleu
+[info] High Elf: tenues de départ des classes [3] copiées d'une autre race de la même faction
+[warn] High Elf: ClientFileString 'BloodElf' en conflit, remplacement par HIGH_ELF
+[info] High Elf: 14 -> 23 (Alliance), classes [2, 3, 4, 5, 6, 8, 9], lignes {'CharSections': 1067, 'CharHairGeosets': 36, 'CharacterFacialHairStyles': 21, 'CharStartOutfit': 14}, 0 fichiers copiés (0 remplacés)
+[info] Broken: tenues de départ des classes [2, 5, 8] copiées d'une autre race de la même faction
+[info] Broken: 2 fichiers sans lien avec les displays joueur ignorés (ancienne extraction incluant des PNJ possible)
+[info] Broken: 22 -> 14 (Horde), classes [1, 2, 3, 5, 6, 7, 8], lignes {'CharSections': 756, 'CharHairGeosets': 30, 'CharacterFacialHairStyles': 15, 'CharStartOutfit': 14}, 1100 fichiers copiés (129 remplacés)
+[info] Goblin: apparence de la race 9 dans D:\repo\reforge-allies\04-Merge\patch-Z.mpq ; modèles et personnalisations de la race source remplacés
+[info] Goblin: tenues de départ des classes [5, 8] copiées d'une autre race de la même faction
+[info] Goblin: 10 lignes SkillRaceClassInfo ignorées (absentes de la base, ex. sorts raciaux : voir Spell.dbc)
+[info] Goblin: 9 -> 9 (Horde), classes [1, 3, 4, 5, 6, 7, 8, 9], lignes {'CharSections': 1028, 'CharHairGeosets': 35, 'CharacterFacialHairStyles': 50, 'CharStartOutfit': 16, 'SkillLineAbility': 2, 'SkillRaceClassInfo': 0}, 0 fichiers copiés (0 remplacés)
+[info] Worgen: tenues de départ des classes [3, 11] copiées d'une autre race de la même faction
+[info] Worgen: 8 lignes SkillRaceClassInfo ignorées (absentes de la base, ex. sorts raciaux : voir Spell.dbc)
+[info] Worgen: 2 fichiers sans lien avec les displays joueur ignorés (ancienne extraction incluant des PNJ possible)
+[info] Worgen: 13 -> 22 (Alliance), classes [1, 3, 4, 5, 6, 8, 9, 11], lignes {'CharSections': 741, 'CharHairGeosets': 28, 'CharacterFacialHairStyles': 36, 'CharStartOutfit': 16, 'SkillRaceClassInfo': 0}, 1095 fichiers copiés (1 remplacés)
+[info] Pandaren: tenues de départ des classes [3, 7] copiées d'une autre race de la même faction
+[info] Pandaren: 2 fichiers sans lien avec les displays joueur ignorés (ancienne extraction incluant des PNJ possible)
+[info] Pandaren: 20 -> 25 (Alliance), classes [1, 3, 5, 6, 7, 8], lignes {'CharSections': 1387, 'CharHairGeosets': 28, 'CharacterFacialHairStyles': 10, 'CharStartOutfit': 12}, 2325 fichiers copiés (0 remplacés)
+[info] Naga: tenues de départ des classes [5, 8] copiées d'une autre race de la même faction
+[info] Naga: 7 lignes SkillRaceClassInfo ignorées (absentes de la base, ex. sorts raciaux : voir Spell.dbc)
+[info] Naga: custom/naga/sirus/female/snaga_female00.skin ramené à 65535 indices (au lieu de 65631, limite 16 bits du client) ; parties du corps rendues visibles : aucune ; 0 géosets jamais affichés retirés, 32 triangles simplifiés
+[info] Naga: 2 fichiers sans lien avec les displays joueur ignorés (ancienne extraction incluant des PNJ possible)
+[info] Naga: 21 -> 13 (Horde), classes [1, 4, 5, 6, 7, 8], lignes {'CharSections': 1315, 'CharHairGeosets': 10, 'CharacterFacialHairStyles': 336, 'CharStartOutfit': 12, 'SkillRaceClassInfo': 0}, 508 fichiers copiés (0 remplacés)
+[info] Zandalari Troll: tenues de départ des classes [5, 8] copiées d'une autre race de la même faction
+[info] Zandalari Troll: 7 lignes SkillRaceClassInfo ignorées (absentes de la base, ex. sorts raciaux : voir Spell.dbc)
+[info] Zandalari Troll: Character/zandalaritroll/female/zandalaritrollfemale00.skin ramené à 65532 indices (au lieu de 71988, limite 16 bits du client) ; parties du corps rendues visibles : aucune ; 0 géosets jamais affichés retirés, 2152 triangles simplifiés
+[info] Zandalari Troll: Character/zandalaritroll/male/zandalaritrollmale00.skin ramené à 65535 indices (au lieu de 88659, limite 16 bits du client) ; parties du corps rendues visibles : aucune ; 0 géosets jamais affichés retirés, 7708 triangles simplifiés
+[info] Zandalari Troll: 2 fichiers sans lien avec les displays joueur ignorés (ancienne extraction incluant des PNJ possible)
+[info] Zandalari Troll: 12 -> 31 (Horde), classes [1, 3, 4, 5, 6, 7, 8], lignes {'CharSections': 2832, 'CharHairGeosets': 22, 'CharacterFacialHairStyles': 315, 'CharStartOutfit': 14, 'SkillLineAbility': 2, 'SkillRaceClassInfo': 0}, 799 fichiers copiés (0 remplacés)
+[info] Forest Troll: apparence de la race 28 dans D:\repo\reforge-allies\03-Races\28-Drakkari-Troll ; modèles et personnalisations de la race source remplacés
+[info] Forest Troll: 186 textures HD adaptées (forest)
+[info] Forest Troll: tenues de départ des classes [5, 8] copiées d'une autre race de la même faction
+[info] Forest Troll: 7 lignes SkillRaceClassInfo ignorées (absentes de la base, ex. sorts raciaux : voir Spell.dbc)
+[info] Forest Troll: 24 -> 18 (Horde), classes [1, 3, 4, 5, 6, 7, 8], lignes {'CharSections': 243, 'CharHairGeosets': 21, 'CharacterFacialHairStyles': 17, 'CharStartOutfit': 14, 'SkillRaceClassInfo': 0}, 613 fichiers copiés (0 remplacés)
+[info] Ice Troll: apparence de la race 28 dans D:\repo\reforge-allies\03-Races\28-Drakkari-Troll ; modèles et personnalisations de la race source remplacés
+[info] Ice Troll: 186 textures HD adaptées (ice)
+[info] Ice Troll: tenues de départ des classes [5, 8] copiées d'une autre race de la même faction
+[info] Ice Troll: 7 lignes SkillRaceClassInfo ignorées (absentes de la base, ex. sorts raciaux : voir Spell.dbc)
+[info] Ice Troll: 25 -> 21 (Horde), classes [1, 3, 4, 5, 6, 7, 8], lignes {'CharSections': 243, 'CharHairGeosets': 21, 'CharacterFacialHairStyles': 17, 'CharStartOutfit': 14, 'SkillRaceClassInfo': 0}, 613 fichiers copiés (613 remplacés)
+[info] Drakkari Troll: tenues de départ des classes [5, 8] copiées d'une autre race de la même faction
+[info] Drakkari Troll: 7 lignes SkillRaceClassInfo ignorées (absentes de la base, ex. sorts raciaux : voir Spell.dbc)
+[info] Drakkari Troll: 28 -> 26 (Horde), classes [1, 3, 4, 5, 6, 7, 8], lignes {'CharSections': 291, 'CharHairGeosets': 21, 'CharacterFacialHairStyles': 17, 'CharStartOutfit': 14, 'SkillRaceClassInfo': 0}, 613 fichiers copiés (613 remplacés)
+[info] Fel Orc: apparence de la race 2 dans D:\repo\reforge-allies\04-Merge\patch-Z.mpq ; modèles et personnalisations de la race source remplacés
+[info] Fel Orc: 719 textures HD adaptées (red)
+[info] Fel Orc: 342 textures faciales HD adaptées (red)
+[info] Fel Orc: 7 lignes SkillRaceClassInfo ignorées (absentes de la base, ex. sorts raciaux : voir Spell.dbc)
+[info] Fel Orc: 23 -> 12 (Horde), classes [1, 3, 4, 6, 7, 9], lignes {'CharSections': 794, 'CharHairGeosets': 25, 'CharacterFacialHairStyles': 18, 'CharStartOutfit': 12, 'SkillRaceClassInfo': 0}, 0 fichiers copiés (0 remplacés)
+[info] Mag'har Orc: apparence de la race 2 dans D:\repo\reforge-allies\04-Merge\patch-Z.mpq ; modèles et personnalisations de la race source remplacés
+[info] Mag'har Orc: 719 textures HD adaptées (brown)
+[info] Mag'har Orc: 342 textures faciales HD adaptées (yellow)
+[info] Mag'har Orc: 49 -> 29 (Horde), classes [1, 3, 4, 6, 7, 9], lignes {'CharSections': 794, 'CharHairGeosets': 25, 'CharacterFacialHairStyles': 18, 'CharStartOutfit': 12}, 0 fichiers copiés (0 remplacés)
+[info] Kul Tiran: 7 lignes SkillRaceClassInfo ignorées (absentes de la base, ex. sorts raciaux : voir Spell.dbc)
+[info] Kul Tiran: 16 -> 32 (Alliance), classes [1, 2, 4, 5, 6, 8, 9], lignes {'CharSections': 264, 'CharHairGeosets': 12, 'CharacterFacialHairStyles': 73, 'CharStartOutfit': 14, 'SkillRaceClassInfo': 0}, 702 fichiers copiés (0 remplacés)
+[info] Dark Iron Dwarf: 2 fichiers sans lien avec les displays joueur ignorés (ancienne extraction incluant des PNJ possible)
+[info] Dark Iron Dwarf: 48 -> 30 (Alliance), classes [1, 2, 3, 4, 5, 6], lignes {'CharSections': 874, 'CharHairGeosets': 19, 'CharacterFacialHairStyles': 15, 'CharStartOutfit': 12}, 511 fichiers copiés (0 remplacés)
+[info] Highmountain Tauren: custom/highmountain/native/female/highmountaintaurenfemale.m2 : 1 texture(s) d'yeux -> custom/highmountain/native/female/eyes3_0.blp
+[info] Highmountain Tauren: custom/highmountain/native/female/highmountaintaurenfemale00.skin ramené à 53652 indices (au lieu de 190380, limite 16 bits du client) ; parties du corps rendues visibles : [2201, 2401, 3801, 10001, 14201, 18601] ; 164 géosets jamais affichés retirés, 0 triangles simplifiés
+[info] Highmountain Tauren: custom/highmountain/native/male/highmountaintaurenmale.m2 : 1 texture(s) d'yeux -> custom/highmountain/native/male/eyes3_0.blp
+[info] Highmountain Tauren: custom/highmountain/native/male/highmountaintaurenmale00.skin ramené à 61494 indices (au lieu de 213459, limite 16 bits du client) ; parties du corps rendues visibles : [2201, 2401, 3801, 10001, 15001, 19601] ; 167 géosets jamais affichés retirés, 0 triangles simplifiés
+[info] Highmountain Tauren: 66 -> 28 (Horde), classes [1, 3, 6, 7, 11], lignes {'CharSections': 1408, 'CharHairGeosets': 2, 'CharacterFacialHairStyles': 2, 'CharStartOutfit': 10}, 2771 fichiers copiés (0 remplacés)
+[info] Lightforged Draenei: 62 -> 15 (Alliance), classes [1, 2, 3, 5, 6, 7, 8], lignes {'CharSections': 66936, 'CharHairGeosets': 15, 'CharacterFacialHairStyles': 487, 'CharStartOutfit': 14}, 979 fichiers copiés (0 remplacés)
+[info] Nightborne: 2 fichiers sans lien avec les displays joueur ignorés (ancienne extraction incluant des PNJ possible)
+[info] Nightborne: 63 -> 17 (Alliance), classes [1, 3, 4, 5, 6, 11], lignes {'CharSections': 88022, 'CharHairGeosets': 34, 'CharacterFacialHairStyles': 469, 'CharStartOutfit': 12}, 1135 fichiers copiés (0 remplacés)
+[info] Illidari Blood Elf: 60 -> 20 (Horde), classes [2, 3, 4, 5, 6, 8, 9], lignes {'CharSections': 7266, 'CharHairGeosets': 36, 'CharacterFacialHairStyles': 220, 'CharStartOutfit': 14}, 1143 fichiers copiés (0 remplacés)
+[info] Void Elf: tenues de départ des classes [3] copiées d'une autre race de la même faction
+[info] Void Elf: 2 fichiers sans lien avec les displays joueur ignorés (ancienne extraction incluant des PNJ possible)
+[info] Void Elf: 59 -> 24 (Alliance), classes [2, 3, 4, 5, 6, 8, 9], lignes {'CharSections': 4717, 'CharHairGeosets': 24, 'CharacterFacialHairStyles': 39, 'CharStartOutfit': 14}, 367 fichiers copiés (0 remplacés)
+[info] Mechagnome: custom/mechagnome/native/female/mechagnomefemale.m2 : 6 texture(s) d'yeux -> custom/mechagnome/native/female/eyes3_0.blp
+[info] Mechagnome: custom/mechagnome/native/female/mechagnomefemale00.skin : 1 reflet(s) d'yeux retiré(s)
+[info] Mechagnome: custom/mechagnome/native/female/mechagnomefemale00.skin ramené à 65532 indices (au lieu de 70410, limite 16 bits du client) ; parties du corps rendues visibles : [301] ; 8 géosets jamais affichés retirés, 1266 triangles simplifiés
+[info] Mechagnome: custom/mechagnome/native/male/mechagnomemale.m2 : 6 texture(s) d'yeux -> custom/mechagnome/native/male/eyes3_0.blp
+[info] Mechagnome: custom/mechagnome/native/male/mechagnomemale00.skin : 1 reflet(s) d'yeux retiré(s)
+[info] Mechagnome: custom/mechagnome/native/male/mechagnomemale00.skin ramené à 65181 indices (au lieu de 70059, limite 16 bits du client) ; parties du corps rendues visibles : [301] ; 12 géosets jamais affichés retirés, 0 triangles simplifiés
+[info] Mechagnome: 2 fichiers sans lien avec les displays joueur ignorés (ancienne extraction incluant des PNJ possible)
+[info] Mechagnome: 67 -> 27 (Alliance), classes [1, 4, 6, 8, 9], lignes {'CharSections': 67080, 'CharHairGeosets': 128, 'CharacterFacialHairStyles': 120, 'CharStartOutfit': 10}, 1416 fichiers copiés (0 remplacés)
+[info] slots de la création de perso : Alliance [1, 3, 4, 7, 11, 15, 17, 22, 23, 24, 25, 27, 30, 32] / Horde [2, 5, 6, 8, 9, 10, 12, 13, 14, 18, 20, 21, 26, 28, 29, 31] (MAX_RACES=30)
+[info] disposition réappliquée à l'exécution selon les tokens de GetAvailableRaces ; IDs de boutons conservés
+[info] ordre visuel des races : Alliance [1, 3, 4, 7, 11, 23, 22, 25] / Horde [2, 5, 6, 8, 14, 10, 9, 13]
+[info] boutons de races régénérés : 8 Alliance (gauche) / 8 Horde (droite), espacement -12
+[info] High Elf: vue normale sur le fond Human sans recadrage (taille équivalente)
+[info] High Elf: zoom sur le fond Human sans recadrage (taille équivalente)
+[info] Broken: ui_broken créé (vue normale, décor Tauren, taille x1.12, champ 1.13 -> 1.13 rad, visée 0.97 -> 1.09, recul 0.42)
+[info] Broken: ui_broken_zoom créé (zoom, décor Draenei, taille x1.03, champ 0.80 -> 0.82 rad, visée 1.54 -> 1.46, recul 0.00)
+[info] Goblin: ui_goblin créé (vue normale, décor Troll, taille x0.76, champ 0.85 -> 0.65 rad, visée 1.29 -> 0.94, recul 0.00, cadrage Gnome)
+[info] Goblin: ui_goblin_zoom créé (zoom, décor Troll, taille x0.88, champ 0.50 -> 0.44 rad, visée 1.56 -> 0.99, recul 0.00, cadrage Gnome)
+[info] Worgen: ui_worgen créé (vue normale, décor NightElf, taille x1.03, champ 1.04 -> 1.07 rad, visée 1.14 -> 1.17, recul 0.00)
+[info] Worgen: ui_worgen_zoom créé (zoom, décor NightElf, taille x1.03, champ 0.73 -> 0.75 rad, visée 1.92 -> 1.87, recul 0.00)
+[info] Pandaren: ui_pandaren créé (vue normale, décor Dwarf, taille x1.52, champ 0.97 -> 1.13 rad, visée 1.11 -> 1.68, recul 0.94)
+[info] Pandaren: ui_pandaren_zoom créé (zoom, décor Dwarf, taille x1.52, champ 0.80 -> 1.12 rad, visée 1.34 -> 2.00, recul 0.00)
+[info] Naga: ui_naga_ créé (vue normale, décor Troll, taille x0.91, champ 0.85 -> 0.77 rad, visée 1.29 -> 1.17, recul 0.00)
+[info] Naga: ui_naga__zoom créé (zoom, décor Troll, taille x0.91, champ 0.50 -> 0.45 rad, visée 1.56 -> 1.41, recul 0.00)
+[info] Zandalari Troll: ui_zandalari_troll créé (vue normale, décor Troll, taille x1.16, champ 0.85 -> 0.96 rad, visée 1.29 -> 1.49, recul 0.00)
+[info] Zandalari Troll: ui_zandalari_troll_zoom créé (zoom, décor Troll, taille x1.16, champ 0.50 -> 0.57 rad, visée 1.56 -> 1.87, recul 0.00)
+[info] Forest Troll: ui_forest_troll créé (vue normale, décor Troll, taille x1.06, champ 0.85 -> 0.89 rad, visée 1.29 -> 1.37, recul 0.00)
+[info] Forest Troll: ui_forest_troll_zoom créé (zoom, décor Troll, taille x1.06, champ 0.50 -> 0.53 rad, visée 1.56 -> 1.67, recul 0.00)
+[info] Ice Troll: ui_ice_troll créé (vue normale, décor Troll, taille x1.06, champ 0.85 -> 0.89 rad, visée 1.29 -> 1.37, recul 0.00)
+[info] Ice Troll: ui_ice_troll_zoom créé (zoom, décor Troll, taille x1.06, champ 0.50 -> 0.53 rad, visée 1.56 -> 1.67, recul 0.00)
+[info] Drakkari Troll: ui_drakkari_troll créé (vue normale, décor Troll, taille x1.06, champ 0.85 -> 0.89 rad, visée 1.29 -> 1.37, recul 0.00)
+[info] Drakkari Troll: ui_drakkari_troll_zoom créé (zoom, décor Troll, taille x1.06, champ 0.50 -> 0.53 rad, visée 1.56 -> 1.67, recul 0.00)
+[info] Fel Orc: vue normale sur le fond Orc sans recadrage (taille équivalente)
+[info] Fel Orc: zoom sur le fond Orc sans recadrage (taille équivalente)
+[info] Mag'har Orc: vue normale sur le fond Orc sans recadrage (taille équivalente)
+[info] Mag'har Orc: zoom sur le fond Orc sans recadrage (taille équivalente)
+[info] Kul Tiran: ui_kul_tiran créé (vue normale, décor Human, taille x1.25, champ 1.13 -> 1.13 rad, visée 1.00 -> 1.25, recul 2.16)
+[info] Kul Tiran: ui_kul_tiran_zoom créé (zoom, décor Human, taille x1.25, champ 0.80 -> 0.96 rad, visée 1.60 -> 2.00, recul 0.00)
+[info] Dark Iron Dwarf: vue normale sur le fond Dwarf sans recadrage (taille équivalente)
+[info] Dark Iron Dwarf: zoom sur le fond Dwarf sans recadrage (taille équivalente)
+[info] Highmountain Tauren: ui_highmountain_tauren créé (vue normale, décor Tauren, taille x1.53, champ 1.13 -> 1.13 rad, visée 0.97 -> 1.48, recul 1.84)
+[info] Highmountain Tauren: ui_highmountain_tauren_zoom créé (zoom, décor Tauren, taille x1.53, champ 0.80 -> 1.12 rad, visée 1.32 -> 1.90, recul 0.00)
+[info] Lightforged Draenei: vue normale sur le fond Draenei sans recadrage (taille équivalente)
+[info] Lightforged Draenei: zoom sur le fond Draenei sans recadrage (taille équivalente)
+[info] Nightborne: vue normale sur le fond NightElf sans recadrage (taille équivalente)
+[info] Nightborne: zoom sur le fond NightElf sans recadrage (taille équivalente)
+[info] Illidari Blood Elf: vue normale sur le fond BloodElf sans recadrage (cadrage BloodElf)
+[info] Illidari Blood Elf: zoom sur le fond BloodElf sans recadrage (cadrage BloodElf)
+[info] Void Elf: vue normale sur le fond Human sans recadrage (taille équivalente)
+[info] Void Elf: zoom sur le fond Human sans recadrage (taille équivalente)
+[info] Mechagnome: vue normale sur le fond Gnome sans recadrage (cadrage Gnome)
+[info] Mechagnome: zoom sur le fond Gnome sans recadrage (cadrage Gnome)
+[info] atlas d'icônes de races : UI-CHARACTERCREATE-RACES_Round.blp
+[info] icône HIGH_ELF_MALE <- 03-Races\14-High-Elf\Portraits\male.png
+[info] icône HIGH_ELF_FEMALE <- 03-Races\14-High-Elf\Portraits\female.png
+[info] icône BROKEN_MALE <- 03-Races\22-Broken\Portraits\male.png
+[info] icône BROKEN_FEMALE <- 03-Races\22-Broken\Portraits\female.png
+[info] icône GOBLIN_MALE <- 03-Races\09-Goblin\Portraits\male.png
+[info] icône GOBLIN_FEMALE <- 03-Races\09-Goblin\Portraits\female.png
+[info] icône WORGEN_MALE <- 03-Races\13-Worgen\Portraits\male.png
+[info] icône WORGEN_FEMALE <- 03-Races\13-Worgen\Portraits\female.png
+[info] icône PANDAREN_MALE <- 03-Races\20-Pandaren\Portraits\male.png
+[info] icône PANDAREN_FEMALE <- 03-Races\20-Pandaren\Portraits\female.png
+[info] icône NAGA__MALE <- 03-Races\21-Naga\Portraits\male.png
+[info] icône NAGA__FEMALE <- 03-Races\21-Naga\Portraits\female.png
+[info] atlas UI-CHARACTERCREATE-RACES_Round.blp réécrit sur place (BLP2 ARGB, en-tête conservé) ; PNG de contrôle : D:\repo\reforge-allies\04-Merge\_manual\UI-CHARACTERCREATE-RACES_Round.png
+[warn] Goblin: 7 ressources référencées absentes de 01-HD, 02-HD-Clean et 03-Races (liste complète dans le rapport)
+[warn] Worgen: 90 ressources référencées absentes de 01-HD, 02-HD-Clean et 03-Races (liste complète dans le rapport)
+[warn] Naga: 2 ressources référencées absentes de 01-HD, 02-HD-Clean et 03-Races (liste complète dans le rapport)
+[warn] Zandalari Troll: 7 ressources référencées absentes de 01-HD, 02-HD-Clean et 03-Races (liste complète dans le rapport)
+[info] patch différentiel : 18642 fichiers nouveaux/modifiés conservés ; 19120 fichiers hérités de la base HD exclus (1650.4 Mo)
+[info] MPQ créé : C:\Jeux\World of Warcraft 3.3.5\Data\patch-Z-WotLK-Allies.mpq (18642 fichiers, compression zlib)
+
+OK -> D:\repo\reforge-allies\04-Merge\patch-Z.mpq
+MPQ : C:\Jeux\World of Warcraft 3.3.5\Data\patch-Z-WotLK-Allies.mpq
+Rapport : D:\repo\reforge-allies\04-Merge\merge-report.md
+Mapping : D:\repo\reforge-allies\04-Merge\race-mapping.json
+Races disponibles : D:\repo\reforge-allies\04-Merge\available-races.md
